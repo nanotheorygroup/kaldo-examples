@@ -52,13 +52,13 @@ uv pip install "git+https://github.com/nanotheorygroup/kaldo"
   
   - The 2nd and 3rd order force constants are calculated with `pyace` and PyACECalculator.
   
-  - The phonon object is created using a 15x15x9 k-point mesh and quantum simulation is conducted at 300 K.
+  - The phonon object is created using a 15x15x12 k-point mesh and quantum simulation is conducted at 300 K.
   
   - The thermal conductivity is then calculated using both direct inversion and with isotopic scattering included.
  
-- Navigate to `ALD_AlN_ACE/15_15_9/` to view calculated properties during simulations.
-- Navigate to `plots/15_15_9/` to view figures generated during simulations.
+- Navigate to `ALD_AlN_ACE/15_15_12/` to view calculated properties during simulations.
+- Navigate to `plots/15_15_12/` to view figures generated during simulations.
   - Alternatively, use the jupyter notebook `kALDo_with_ace_gallery.ipynb` to visualize all properties calculated during simulations.
  
- Reference Thermal Conductivity (15x15x9 2nd order supercell, 4x4x3 3rd order supercell, 15x15x9 k-point mesh):
-  - ***260.3 W/m-K (Inversion), 259.9 W/m-K (Isotopic)***
+ Reference Thermal Conductivity (5x5x3 2nd order supercell, 3x3x2 3rd order supercell, 15x15x12 k-point mesh):
+  - ***257.2 W/m-K (Inversion), 256.5 W/m-K (Isotopic)***
