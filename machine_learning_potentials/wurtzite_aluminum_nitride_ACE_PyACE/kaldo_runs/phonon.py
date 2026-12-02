@@ -9,6 +9,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from pyace import PyACECalculator
 
+
 # We start from the atoms object for w-AlN
 raw_atoms = bulk('AlN','wurtzite', a=3.13, c=5.02)
 ace_calculator = PyACECalculator('w-AlN_ace_2023-06-20.yaml')
@@ -20,7 +21,7 @@ atoms = read('AlN.traj')
 path = atoms.cell.bandpath('GKMGA', npoints=300)
 
 # Config super cell and calculator input
-second_supercell = np.array([15, 15, 9])
+second_supercell = np.array([5, 5, 3])
 
 # Create a finite difference object
 forceconstants_config  = {'atoms':atoms,'supercell': second_supercell, 'folder':'fd_ACE/'}
@@ -29,16 +30,12 @@ forceconstants = ForceConstants(**forceconstants_config)
 # Compute 2nd IFCs with ace alculators
 forceconstants.second.calculate(ace_calculator, delta_shift=1e-4)
 Cij = forceconstants.elastic_prop()
-print('\n')
-print("C11: %.1f GPa" %Cij[0, 0, 0, 0])
-print("C12: %.1f GPa" %Cij[0, 0, 1, 1])
-print("C44: %.1f GPa" %Cij[1, 2, 1, 2])
 np.save("Cij.npy", Cij)
 
 # Define k-point grids, temperature
 # and the assumption for the
 # phonon poluation (i.e classical vs. quantum)
-kpts = [15, 15 , 9]
+kpts = [15, 15, 12]
 temperature = 300
 is_classic = False
 k_label = str(kpts[0]) + '_' + str(kpts[1]) + '_' + str(kpts[2])

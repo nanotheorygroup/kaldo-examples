@@ -17,8 +17,8 @@ ace_calculator = PyACECalculator('w-AlN_ace_2023-06-20.yaml')
 atoms = read('AlN.traj')
 
 # Config super cell and calculator input
-second_supercell = np.array([15, 15, 9])
-third_supercell = np.array([4, 4, 3])
+second_supercell = np.array([5, 5, 3])
+third_supercell = np.array([3, 3, 2])
 
 # Create a finite difference object
 forceconstants_config  = {'atoms':atoms,'supercell': second_supercell, 
@@ -34,7 +34,7 @@ forceconstants.third.calculate(ace_calculator, delta_shift=1e-4)
 # and the assumption for the
 # phonon poluation (i.e classical vs. quantum)
 
-kpts = [15, 15, 9]
+kpts = [15, 15, 12]
 temperature = 300
 is_classic = False
 k_label = str(kpts[0]) + '_' + str(kpts[1]) + str(kpts[2])
