@@ -46,7 +46,7 @@ np.save("Cij.npy", Cij)
 # Define k-point grids, temperature
 # and the assumption for the
 # phonon poluation (i.e classical vs. quantum)
-k = 15
+k = 10
 kpts = [k, k, k]
 temperature = 300
 is_classic = False
