@@ -7,9 +7,11 @@ These examples demonstrate kALDo workflows using **empirical interatomic potenti
    :maxdepth: 1
 
    Amorphous Silicon Tersoff Lammps <amorphous_silicon_Tersoff_LAMMPS>
+   Argon Cumulant Lj Tdep <argon_cumulant_LJ_TDEP>
    Carbon Diamond Tersoff Ase Lammps <carbon_diamond_Tersoff_ASE_LAMMPS>
    Carbon Nanotube Tersoff Lammps <carbon_nanotube_Tersoff_LAMMPS>
    Silicon Clathrate Tersoff Lammps <silicon_clathrate_Tersoff_LAMMPS>
+   Silicon Cumulant Sw Tdep <silicon_cumulant_SW_TDEP>
 
 
 .. include:: ../../../empirical_potentials/README_details.md

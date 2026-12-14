@@ -663,6 +663,30 @@
   
   
     <li class="md-nav__item">
+      <a href="argon_cumulant_LJ_TDEP.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    <span title="/docsource/empirical_potentials/argon_cumulant_lj_tdep.md (reference label)"><span>Argon Cumulant Lj Tdep</span></span>
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="carbon_diamond_Tersoff_ASE_LAMMPS.html" class="md-nav__link">
         
   
@@ -717,6 +741,30 @@
   
   <span class="md-ellipsis">
     <span title="/docsource/empirical_potentials/silicon_clathrate_tersoff_lammps.ipynb (reference label)"><span>Silicon Clathrate Tersoff Lammps</span></span>
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="silicon_cumulant_SW_TDEP.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    <span title="/docsource/empirical_potentials/silicon_cumulant_sw_tdep.md (reference label)"><span>Silicon Cumulant Sw Tdep</span></span>
     
   </span>
   
@@ -789,6 +837,16 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="argon_cumulant_LJ_TDEP.html" class="md-nav__link">
+    
+    <span class="md-ellipsis">
+      <span title="/docsource/empirical_potentials/argon_cumulant_lj_tdep.md (reference label)"><span>Argon Cumulant Lj Tdep</span></span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="carbon_diamond_Tersoff_ASE_LAMMPS.html" class="md-nav__link">
     
     <span class="md-ellipsis">
@@ -813,6 +871,16 @@
     
     <span class="md-ellipsis">
       <span title="/docsource/empirical_potentials/silicon_clathrate_tersoff_lammps.ipynb (reference label)"><span>Silicon Clathrate Tersoff Lammps</span></span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="silicon_cumulant_SW_TDEP.html" class="md-nav__link">
+    
+    <span class="md-ellipsis">
+      <span title="/docsource/empirical_potentials/silicon_cumulant_sw_tdep.md (reference label)"><span>Silicon Cumulant Sw Tdep</span></span>
     </span>
   </a>
   
@@ -990,16 +1058,18 @@
 <div class="toctree-wrapper compound">
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="amorphous_silicon_Tersoff_LAMMPS.html">Amorphous Silicon Tersoff Lammps</a></li>
+<li class="toctree-l1"><a class="reference internal" href="argon_cumulant_LJ_TDEP.html">Argon Cumulant Lj Tdep</a></li>
 <li class="toctree-l1"><a class="reference internal" href="carbon_diamond_Tersoff_ASE_LAMMPS.html">Carbon Diamond Tersoff Ase Lammps</a></li>
 <li class="toctree-l1"><a class="reference internal" href="carbon_nanotube_Tersoff_LAMMPS.html">Carbon Nanotube Tersoff Lammps</a></li>
 <li class="toctree-l1"><a class="reference internal" href="silicon_clathrate_Tersoff_LAMMPS.html">Silicon Clathrate Tersoff Lammps</a></li>
+<li class="toctree-l1"><a class="reference internal" href="silicon_cumulant_SW_TDEP.html">Silicon Cumulant Sw Tdep</a></li>
 </ul>
 </div>
 <h2 id="setup-instructions">Setup Instructions<a class="headerlink" href="#setup-instructions" title="Link to this heading">¶</a></h2>
 <p>These examples use the <a class="reference external" href="https://docs.lammps.org/pair_tersoff.html">Tersoff potential</a> for interatomic interactions.</p>
 <h2 id="requirements">Requirements<a class="headerlink" href="#requirements" title="Link to this heading">¶</a></h2>
 <p>Download and install <a class="reference external" href="https://lammps.sandia.gov/download.html">LAMMPS</a> before running these examples.</p>
-<h2 id="compiling-lammps-with-python-ase-support">Compiling LAMMPS with Python/ASE support<a class="headerlink" href="#compiling-lammps-with-python-ase-support" title="Link to this heading">¶</a></h2>
+<h2 id="compiling-lammps-with-python-ase-support"><span id="compiling-lammps-with-pythonase-support"></span>Compiling LAMMPS with Python/ASE support<a class="headerlink" href="#compiling-lammps-with-python-ase-support" title="Link to this heading">¶</a></h2>
 <p>To calculate 2nd and 3rd order force constants with LAMMPS and ASE, compile LAMMPS with shared library support using cmake:</p>
 <div class="highlight-console notranslate"><div class="highlight"><pre><span></span><code><span class="go">cd path/to/lammps/src</span>
 <span class="go">mkdir build</span>
@@ -1016,7 +1086,7 @@
 <span class="go">make install-python</span>
 </code></pre></div>
 </div>
-<h2 id="gpu-cpu-configuration">GPU/CPU Configuration<a class="headerlink" href="#gpu-cpu-configuration" title="Link to this heading">¶</a></h2>
+<h2 id="gpu-cpu-configuration"><span id="gpucpu-configuration"></span>GPU/CPU Configuration<a class="headerlink" href="#gpu-cpu-configuration" title="Link to this heading">¶</a></h2>
 <p>For TensorFlow-based calculations, you can specify GPU or CPU usage following <a class="reference external" href="https://stackoverflow.com/questions/40069883/how-to-set-specific-gpu-in-tensorflow">these instructions</a>.</p>
 <hr class="docutils" />
 <h2 id="list-and-content-of-examples-folder">List and content of examples folder<a class="headerlink" href="#list-and-content-of-examples-folder" title="Link to this heading">¶</a></h2>
@@ -1030,6 +1100,10 @@ This example illustrates how to perform thermal transport simulation for a carbo
 This example illustrates how to perform thermal transport simulation for a 10,0 carbon nanotube (40 atoms per cell) system using <a class="reference external" href="https://docs.lammps.org/Packages_details.html#pkg-phonon">LAMMPS PHONON</a> package as force calculator.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">silicon_clathrate_Tersoff_LAMMPS:</span></code>
 This example illustrates how to perform thermal transport simulation for a type I clathrate (46 atoms per cell) system using <a class="reference external" href="https://docs.lammps.org/Packages_details.html#pkg-phonon">LAMMPS PHONON</a> package as force calculator.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">silicon_cumulant_SW_TDEP:</span></code>
+This example illustrates how to compute anharmonic cumulant free-energy corrections (F1/F2) for crystalline silicon from Stillinger-Weber TDEP force constants with the <code class="docutils literal notranslate"><span class="pre">kaldo.cumulant</span></code> subpackage.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">argon_cumulant_LJ_TDEP:</span></code>
+This example illustrates how to compute anharmonic cumulant free-energy corrections (F1/F2) for Lennard-Jones FCC argon (one-atom primitive cell) from TDEP force constants with the <code class="docutils literal notranslate"><span class="pre">kaldo.cumulant</span></code> subpackage.</p></li>
 </ul>
 <hr class="docutils" />
 <h2 id="git-large-file-storage-lfs">Git Large File Storage (LFS)<a class="headerlink" href="#git-large-file-storage-lfs" title="Link to this heading">¶</a></h2>
@@ -1101,7 +1175,7 @@ This example illustrates how to perform thermal transport simulation for a type 
     
       
         <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-        <script src="../../_static/sphinx_immaterial_theme.32136f45f91ae6956.min.js?v=a7a9472a"></script>
+        <script src="../../_static/sphinx_immaterial_theme.ce3f826234c1e494c.min.js?v=6917d573"></script>
         <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     
   </body>
