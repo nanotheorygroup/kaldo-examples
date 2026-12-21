@@ -8,28 +8,12 @@ These examples demonstrate kALDo workflows using **empirical interatomic potenti
 
 These examples use the [Tersoff potential](https://docs.lammps.org/pair_tersoff.html) for interatomic interactions.
 
-### Requirements
-
-Download and install [LAMMPS](https://lammps.sandia.gov/download.html) before running these examples.
-
 ### Compiling LAMMPS with Python/ASE support
 
 To calculate 2nd and 3rd order force constants with LAMMPS and ASE, compile LAMMPS with shared library support using cmake:
 
 ```console
-cd path/to/lammps/src
-mkdir build
-cd build
-cmake ../cmake -DLAMMPS_EXCEPTIONS=yes \
-               -DBUILD_SHARED_LIBS=yes \
-               -DMLIAP_ENABLE_PYTHON=yes \
-               -DPKG_PYTHON=yes \
-               -DPKG_MANYBODY=yes \
-               -DPKG_KSPACE=yes \
-               -DPKG_PHONON=yes \
-               -DPYTHON_EXECUTABLE:FILEPATH=`which python`
-make -j 16
-make install-python
+uv pip install lammps[mpi]
 ```
 
 ### GPU/CPU Configuration
