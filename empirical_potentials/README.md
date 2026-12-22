@@ -13,7 +13,19 @@ These examples use the [Tersoff potential](https://docs.lammps.org/pair_tersoff.
 To calculate 2nd and 3rd order force constants with LAMMPS and ASE, compile LAMMPS with shared library support using cmake:
 
 ```console
-uv pip install lammps[mpi]
+cd path/to/lammps/src
+mkdir build
+cd build
+cmake ../cmake -DLAMMPS_EXCEPTIONS=yes \
+               -DBUILD_SHARED_LIBS=yes \
+               -DMLIAP_ENABLE_PYTHON=yes \
+               -DPKG_PYTHON=yes \
+               -DPKG_MANYBODY=yes \
+               -DPKG_KSPACE=yes \
+               -DPKG_PHONON=yes \
+               -DPYTHON_EXECUTABLE:FILEPATH=`which python`
+make -j 16
+make install-python
 ```
 
 ### GPU/CPU Configuration
