@@ -65,7 +65,7 @@ phonons = Phonons(forceconstants=forceconstants, **phonons_config)
 # Make plots for quick data visualization
 plotter.plot_dispersion(phonons, with_velocity=True, is_showing=False)
 plotter.plot_dos(phonons, is_showing=False)
-
+exit()
 # Compute thermal conductivity (t.c.) by solving Boltzmann Transport
 # Equation (BTE) with various of methods
 
