@@ -1,0 +1,281 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797979688.872755 2136026 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-22 14:49:49,525 - kaldo - INFO - Reading dynamical matrix
+2026-12-22 14:49:49,591 - kaldo - INFO - Reading sparse third order
+2026-12-22 14:49:49,595 - kaldo - INFO - Processing sparse third order file (27.6 MB).
+2026-12-22 14:49:49,595 - kaldo - INFO - Using hybrid optimized sparse import
+2026-12-22 14:49:49,595 - kaldo - INFO - Using L array type (<class 'numpy.uint64'>)
+2026-12-22 14:49:49,596 - kaldo - INFO - Using adaptive chunk size: 100000 entries
+2026-12-22 14:49:50,257 - kaldo - INFO - File contains 596,393 lines
+2026-12-22 14:49:50,389 - kaldo - INFO - Progress: 5% (29,819/596,393 lines, 0K entries)
+2026-12-22 14:49:50,524 - kaldo - INFO - Progress: 10% (59,638/596,393 lines, 100K entries)
+2026-12-22 14:49:50,701 - kaldo - INFO - Progress: 15% (89,457/596,393 lines, 200K entries)
+2026-12-22 14:49:50,896 - kaldo - INFO - Progress: 20% (119,276/596,393 lines, 200K entries)
+2026-12-22 14:49:51,026 - kaldo - INFO - Progress: 25% (149,095/596,393 lines, 300K entries)
+2026-12-22 14:49:51,145 - kaldo - INFO - Progress: 30% (178,914/596,393 lines, 400K entries)
+2026-12-22 14:49:51,237 - kaldo - INFO - Progress: 35% (208,733/596,393 lines, 400K entries)
+2026-12-22 14:49:51,282 - kaldo - INFO - Progress: 40% (238,552/596,393 lines, 400K entries)
+2026-12-22 14:49:51,326 - kaldo - INFO - Progress: 45% (268,371/596,393 lines, 400K entries)
+2026-12-22 14:49:51,371 - kaldo - INFO - Progress: 50% (298,190/596,393 lines, 400K entries)
+2026-12-22 14:49:51,414 - kaldo - INFO - Progress: 55% (328,009/596,393 lines, 400K entries)
+2026-12-22 14:49:51,457 - kaldo - INFO - Progress: 60% (357,828/596,393 lines, 400K entries)
+2026-12-22 14:49:51,500 - kaldo - INFO - Progress: 65% (387,647/596,393 lines, 400K entries)
+2026-12-22 14:49:51,544 - kaldo - INFO - Progress: 70% (417,466/596,393 lines, 400K entries)
+2026-12-22 14:49:51,588 - kaldo - INFO - Progress: 75% (447,285/596,393 lines, 400K entries)
+2026-12-22 14:49:51,630 - kaldo - INFO - Progress: 80% (477,104/596,393 lines, 400K entries)
+2026-12-22 14:49:51,674 - kaldo - INFO - Progress: 85% (506,923/596,393 lines, 400K entries)
+2026-12-22 14:49:51,718 - kaldo - INFO - Progress: 90% (536,742/596,393 lines, 400K entries)
+2026-12-22 14:49:51,761 - kaldo - INFO - Progress: 95% (566,561/596,393 lines, 400K entries)
+2026-12-22 14:49:51,807 - kaldo - INFO - Progress: 100% (596,380/596,393 lines, 400K entries)
+2026-12-22 14:49:51,809 - kaldo - INFO - Processing complete: 198,615 interactions → 482,701 entries (81.0% non-zero)
+2026-12-22 14:49:54,555 - kaldo - INFO - ✓ Sparse matrix created: 482,701 entries, shape (40, 3, 120, 3, 120, 3)
+2026-12-22 14:49:54,557 - kaldo - INFO - Hybrid import successful with array method
+I0000 00:00:1797979799.734051 2136026 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 79189 MB memory:  -> device: 0, name: NVIDIA A100-SXM4-80GB, pci bus id: 0000:03:00.0, compute capability: 8.0
+I0000 00:00:1797979799.738463 2136026 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:1 with 79189 MB memory:  -> device: 1, name: NVIDIA A100-SXM4-80GB, pci bus id: 0000:41:00.0, compute capability: 8.0
+I0000 00:00:1797979799.743128 2136026 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:2 with 79189 MB memory:  -> device: 2, name: NVIDIA A100-SXM4-80GB, pci bus id: 0000:82:00.0, compute capability: 8.0
+I0000 00:00:1797979799.747498 2136026 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:3 with 79189 MB memory:  -> device: 3, name: NVIDIA A100-SXM4-80GB, pci bus id: 0000:c1:00.0, compute capability: 8.0
+I0000 00:00:1797979800.116855 2136026 cuda_solvers.cc:175] Creating GpuSolver handles for stream 0x1423f840
+/global/cfs/cdirs/m5411/zekun/kaldo-nersc/kaldo-rerun/lib/python3.12/site-packages/kaldo/observables/harmonic_with_q.py:931: RuntimeWarning: invalid value encountered in sqrt
+  inverse_sqrt_freq = tf.cast(tf.convert_to_tensor(1 / np.sqrt(frequency)), tf.complex128)
+2026-12-22 14:50:06,479 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/_eigensystem not found in numpy format, calculating _eigensystem
+2026-12-22 14:50:06,480 - kaldo - INFO - eigensystem: [151 121 120] * <class 'complex'>
+2026-12-22 14:50:06,480 - kaldo - INFO - Memory needed: 35 MB, available: 511608 / 540314 MB
+2026-12-22 14:50:07,255 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/_eigensystem stored
+2026-12-22 14:50:07,257 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode not found in numpy format, calculating physical_mode
+2026-12-22 14:50:07,260 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/frequency not found in numpy format, calculating frequency
+2026-12-22 14:50:07,651 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/frequency stored
+2026-12-22 14:50:07,665 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode stored
+2026-12-22 14:50:09,752 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/_eigensystem
+2026-12-22 14:50:09,757 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 14:50:10,289 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/inverse/300/quantum/conductivity not found in formatted format, calculating conductivity
+2026-12-22 14:50:10,295 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/inverse/300/quantum/mean_free_path not found in formatted format, calculating mean_free_path
+2026-12-22 14:50:10,299 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 14:50:10,299 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/velocity not found in numpy format, calculating velocity
+/global/cfs/cdirs/m5411/zekun/kaldo-nersc/kaldo-rerun/lib/python3.12/site-packages/kaldo/observables/harmonic_with_q.py:931: RuntimeWarning: invalid value encountered in sqrt
+  inverse_sqrt_freq = tf.cast(tf.convert_to_tensor(1 / np.sqrt(frequency)), tf.complex128)
+2026-12-22 14:50:12,355 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/velocity stored
+2026-12-22 14:50:12,365 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 14:50:12,373 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/frequency
+2026-12-22 14:50:12,379 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/_ps_gamma_and_gamma_tensor not found in numpy format, calculating _ps_gamma_and_gamma_tensor
+2026-12-22 14:50:12,381 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/population not found in numpy format, calculating population
+2026-12-22 14:50:12,834 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/population stored
+2026-12-22 14:50:12,835 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/_sparse_phase_and_potential not found in numpy format, calculating _sparse_phase_and_potential
+2026-12-22 14:50:15,248 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/_eigensystem
+2026-12-22 14:50:15,267 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 14:50:15,273 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/frequency
+2026-12-22 14:50:15,278 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/velocity
+2026-12-22 14:50:15,282 - kaldo - INFO - Projection started
+2026-12-22 14:58:18,390 - kaldo - INFO - Completed IBZ k-point 1/151 (index 32)
+2026-12-22 14:58:18,403 - kaldo - INFO - Completed IBZ k-point 2/151 (index 88)
+2026-12-22 14:58:18,403 - kaldo - INFO - Completed IBZ k-point 3/151 (index 7)
+2026-12-22 14:58:18,404 - kaldo - INFO - Completed IBZ k-point 4/151 (index 130)
+2026-12-22 14:58:18,404 - kaldo - INFO - Completed IBZ k-point 5/151 (index 54)
+2026-12-22 14:58:18,404 - kaldo - INFO - Completed IBZ k-point 6/151 (index 142)
+2026-12-22 14:58:18,405 - kaldo - INFO - Completed IBZ k-point 7/151 (index 90)
+2026-12-22 14:58:18,405 - kaldo - INFO - Completed IBZ k-point 8/151 (index 14)
+2026-12-22 14:58:18,405 - kaldo - INFO - Completed IBZ k-point 9/151 (index 101)
+2026-12-22 14:58:18,406 - kaldo - INFO - Completed IBZ k-point 10/151 (index 93)
+2026-12-22 14:58:18,406 - kaldo - INFO - Completed IBZ k-point 11/151 (index 110)
+2026-12-22 14:58:18,406 - kaldo - INFO - Completed IBZ k-point 12/151 (index 35)
+2026-12-22 14:58:18,406 - kaldo - INFO - Completed IBZ k-point 13/151 (index 98)
+2026-12-22 14:58:18,407 - kaldo - INFO - Completed IBZ k-point 14/151 (index 61)
+2026-12-22 14:58:18,407 - kaldo - INFO - Completed IBZ k-point 15/151 (index 126)
+2026-12-22 14:58:18,407 - kaldo - INFO - Completed IBZ k-point 16/151 (index 63)
+2026-12-22 14:58:18,407 - kaldo - INFO - Completed IBZ k-point 17/151 (index 0)
+2026-12-22 14:58:18,408 - kaldo - INFO - Completed IBZ k-point 18/151 (index 128)
+2026-12-22 14:58:18,408 - kaldo - INFO - Completed IBZ k-point 19/151 (index 122)
+2026-12-22 14:58:18,408 - kaldo - INFO - Completed IBZ k-point 20/151 (index 5)
+2026-12-22 14:58:18,408 - kaldo - INFO - Completed IBZ k-point 21/151 (index 138)
+2026-12-22 14:58:18,409 - kaldo - INFO - Completed IBZ k-point 22/151 (index 149)
+2026-12-22 14:58:18,409 - kaldo - INFO - Completed IBZ k-point 23/151 (index 25)
+2026-12-22 14:58:18,409 - kaldo - INFO - Completed IBZ k-point 24/151 (index 115)
+2026-12-22 14:58:18,409 - kaldo - INFO - Completed IBZ k-point 25/151 (index 46)
+2026-12-22 14:58:18,409 - kaldo - INFO - Completed IBZ k-point 26/151 (index 94)
+2026-12-22 14:58:18,410 - kaldo - INFO - Completed IBZ k-point 27/151 (index 113)
+2026-12-22 14:58:18,410 - kaldo - INFO - Completed IBZ k-point 28/151 (index 97)
+2026-12-22 14:58:18,410 - kaldo - INFO - Completed IBZ k-point 29/151 (index 51)
+2026-12-22 14:58:18,410 - kaldo - INFO - Completed IBZ k-point 30/151 (index 119)
+2026-12-22 14:58:18,411 - kaldo - INFO - Completed IBZ k-point 31/151 (index 37)
+2026-12-22 14:58:18,411 - kaldo - INFO - Completed IBZ k-point 32/151 (index 86)
+2026-12-22 14:58:18,411 - kaldo - INFO - Completed IBZ k-point 33/151 (index 123)
+2026-12-22 14:58:18,411 - kaldo - INFO - Completed IBZ k-point 34/151 (index 120)
+2026-12-22 14:58:18,411 - kaldo - INFO - Completed IBZ k-point 35/151 (index 105)
+2026-12-22 14:58:18,412 - kaldo - INFO - Completed IBZ k-point 36/151 (index 129)
+2026-12-22 14:58:18,412 - kaldo - INFO - Completed IBZ k-point 37/151 (index 91)
+2026-12-22 14:58:18,412 - kaldo - INFO - Completed IBZ k-point 38/151 (index 50)
+2026-12-22 14:58:18,412 - kaldo - INFO - Completed IBZ k-point 39/151 (index 23)
+2026-12-22 14:58:18,412 - kaldo - INFO - Completed IBZ k-point 40/151 (index 38)
+2026-12-22 14:58:18,413 - kaldo - INFO - Completed IBZ k-point 41/151 (index 17)
+2026-12-22 14:58:18,413 - kaldo - INFO - Completed IBZ k-point 42/151 (index 77)
+2026-12-22 14:58:18,413 - kaldo - INFO - Completed IBZ k-point 43/151 (index 49)
+2026-12-22 14:58:18,413 - kaldo - INFO - Completed IBZ k-point 44/151 (index 127)
+2026-12-22 14:58:18,413 - kaldo - INFO - Completed IBZ k-point 45/151 (index 72)
+2026-12-22 14:58:18,414 - kaldo - INFO - Completed IBZ k-point 46/151 (index 13)
+2026-12-22 14:58:18,414 - kaldo - INFO - Completed IBZ k-point 47/151 (index 118)
+2026-12-22 14:58:18,414 - kaldo - INFO - Completed IBZ k-point 48/151 (index 99)
+2026-12-22 14:58:18,414 - kaldo - INFO - Completed IBZ k-point 49/151 (index 137)
+2026-12-22 14:58:18,414 - kaldo - INFO - Completed IBZ k-point 50/151 (index 39)
+2026-12-22 14:58:18,415 - kaldo - INFO - Completed IBZ k-point 51/151 (index 124)
+2026-12-22 14:58:18,415 - kaldo - INFO - Completed IBZ k-point 52/151 (index 92)
+2026-12-22 14:58:18,415 - kaldo - INFO - Completed IBZ k-point 53/151 (index 85)
+2026-12-22 14:58:18,415 - kaldo - INFO - Completed IBZ k-point 54/151 (index 8)
+2026-12-22 14:58:18,415 - kaldo - INFO - Completed IBZ k-point 55/151 (index 3)
+2026-12-22 14:58:18,416 - kaldo - INFO - Completed IBZ k-point 56/151 (index 146)
+2026-12-22 14:58:18,416 - kaldo - INFO - Completed IBZ k-point 57/151 (index 89)
+2026-12-22 14:58:18,416 - kaldo - INFO - Completed IBZ k-point 58/151 (index 104)
+2026-12-22 14:58:18,416 - kaldo - INFO - Completed IBZ k-point 59/151 (index 79)
+2026-12-22 14:58:18,416 - kaldo - INFO - Completed IBZ k-point 60/151 (index 81)
+2026-12-22 14:58:18,416 - kaldo - INFO - Completed IBZ k-point 61/151 (index 147)
+2026-12-22 14:58:18,417 - kaldo - INFO - Completed IBZ k-point 62/151 (index 69)
+2026-12-22 14:58:18,417 - kaldo - INFO - Completed IBZ k-point 63/151 (index 71)
+2026-12-22 14:58:18,417 - kaldo - INFO - Completed IBZ k-point 64/151 (index 62)
+2026-12-22 14:58:18,417 - kaldo - INFO - Completed IBZ k-point 65/151 (index 106)
+2026-12-22 14:58:18,417 - kaldo - INFO - Completed IBZ k-point 66/151 (index 144)
+2026-12-22 14:58:18,418 - kaldo - INFO - Completed IBZ k-point 67/151 (index 68)
+2026-12-22 14:58:18,418 - kaldo - INFO - Completed IBZ k-point 68/151 (index 70)
+2026-12-22 14:58:18,418 - kaldo - INFO - Completed IBZ k-point 69/151 (index 125)
+2026-12-22 14:58:18,418 - kaldo - INFO - Completed IBZ k-point 70/151 (index 121)
+2026-12-22 14:58:18,418 - kaldo - INFO - Completed IBZ k-point 71/151 (index 41)
+2026-12-22 14:58:18,418 - kaldo - INFO - Completed IBZ k-point 72/151 (index 2)
+2026-12-22 14:58:18,419 - kaldo - INFO - Completed IBZ k-point 73/151 (index 135)
+2026-12-22 14:58:18,419 - kaldo - INFO - Completed IBZ k-point 74/151 (index 60)
+2026-12-22 14:58:18,419 - kaldo - INFO - Completed IBZ k-point 75/151 (index 48)
+2026-12-22 14:58:18,419 - kaldo - INFO - Completed IBZ k-point 76/151 (index 143)
+2026-12-22 14:58:18,419 - kaldo - INFO - Completed IBZ k-point 77/151 (index 18)
+2026-12-22 14:58:18,419 - kaldo - INFO - Completed IBZ k-point 78/151 (index 67)
+2026-12-22 14:58:18,420 - kaldo - INFO - Completed IBZ k-point 79/151 (index 11)
+2026-12-22 14:58:18,420 - kaldo - INFO - Completed IBZ k-point 80/151 (index 112)
+2026-12-22 14:58:18,420 - kaldo - INFO - Completed IBZ k-point 81/151 (index 103)
+2026-12-22 14:58:18,420 - kaldo - INFO - Completed IBZ k-point 82/151 (index 40)
+2026-12-22 14:58:18,420 - kaldo - INFO - Completed IBZ k-point 83/151 (index 20)
+2026-12-22 14:58:18,421 - kaldo - INFO - Completed IBZ k-point 84/151 (index 12)
+2026-12-22 14:58:18,421 - kaldo - INFO - Completed IBZ k-point 85/151 (index 34)
+2026-12-22 14:58:18,421 - kaldo - INFO - Completed IBZ k-point 86/151 (index 44)
+2026-12-22 14:58:18,421 - kaldo - INFO - Completed IBZ k-point 87/151 (index 108)
+2026-12-22 14:58:18,421 - kaldo - INFO - Completed IBZ k-point 88/151 (index 73)
+2026-12-22 14:58:18,422 - kaldo - INFO - Completed IBZ k-point 89/151 (index 58)
+2026-12-22 14:58:18,422 - kaldo - INFO - Completed IBZ k-point 90/151 (index 84)
+2026-12-22 14:58:18,422 - kaldo - INFO - Completed IBZ k-point 91/151 (index 27)
+2026-12-22 14:58:18,422 - kaldo - INFO - Completed IBZ k-point 92/151 (index 55)
+2026-12-22 14:58:18,422 - kaldo - INFO - Completed IBZ k-point 93/151 (index 145)
+2026-12-22 14:58:18,422 - kaldo - INFO - Completed IBZ k-point 94/151 (index 96)
+2026-12-22 14:58:18,423 - kaldo - INFO - Completed IBZ k-point 95/151 (index 82)
+2026-12-22 14:58:18,423 - kaldo - INFO - Completed IBZ k-point 96/151 (index 76)
+2026-12-22 14:58:18,423 - kaldo - INFO - Completed IBZ k-point 97/151 (index 29)
+2026-12-22 14:58:18,423 - kaldo - INFO - Completed IBZ k-point 98/151 (index 30)
+2026-12-22 14:58:18,423 - kaldo - INFO - Completed IBZ k-point 99/151 (index 24)
+2026-12-22 14:58:18,424 - kaldo - INFO - Completed IBZ k-point 100/151 (index 31)
+2026-12-22 14:58:18,424 - kaldo - INFO - Completed IBZ k-point 101/151 (index 111)
+2026-12-22 14:58:18,424 - kaldo - INFO - Completed IBZ k-point 102/151 (index 59)
+2026-12-22 14:58:18,424 - kaldo - INFO - Completed IBZ k-point 103/151 (index 100)
+2026-12-22 14:58:18,424 - kaldo - INFO - Completed IBZ k-point 104/151 (index 26)
+2026-12-22 14:58:18,424 - kaldo - INFO - Completed IBZ k-point 105/151 (index 9)
+2026-12-22 14:58:18,425 - kaldo - INFO - Completed IBZ k-point 106/151 (index 87)
+2026-12-22 14:58:18,425 - kaldo - INFO - Completed IBZ k-point 107/151 (index 47)
+2026-12-22 14:58:18,425 - kaldo - INFO - Completed IBZ k-point 108/151 (index 33)
+2026-12-22 14:58:18,425 - kaldo - INFO - Completed IBZ k-point 109/151 (index 116)
+2026-12-22 14:58:18,425 - kaldo - INFO - Completed IBZ k-point 110/151 (index 56)
+2026-12-22 14:58:18,425 - kaldo - INFO - Completed IBZ k-point 111/151 (index 75)
+2026-12-22 14:58:18,426 - kaldo - INFO - Completed IBZ k-point 112/151 (index 95)
+2026-12-22 14:58:18,426 - kaldo - INFO - Completed IBZ k-point 113/151 (index 102)
+2026-12-22 14:58:18,426 - kaldo - INFO - Completed IBZ k-point 114/151 (index 117)
+2026-12-22 14:58:18,426 - kaldo - INFO - Completed IBZ k-point 115/151 (index 109)
+2026-12-22 14:58:18,426 - kaldo - INFO - Completed IBZ k-point 116/151 (index 78)
+2026-12-22 14:58:18,427 - kaldo - INFO - Completed IBZ k-point 117/151 (index 107)
+2026-12-22 14:58:18,427 - kaldo - INFO - Completed IBZ k-point 118/151 (index 19)
+2026-12-22 14:58:18,427 - kaldo - INFO - Completed IBZ k-point 119/151 (index 83)
+2026-12-22 14:58:18,427 - kaldo - INFO - Completed IBZ k-point 120/151 (index 134)
+2026-12-22 14:58:18,427 - kaldo - INFO - Completed IBZ k-point 121/151 (index 53)
+2026-12-22 14:58:18,427 - kaldo - INFO - Completed IBZ k-point 122/151 (index 133)
+2026-12-22 14:58:18,428 - kaldo - INFO - Completed IBZ k-point 123/151 (index 64)
+2026-12-22 14:58:18,428 - kaldo - INFO - Completed IBZ k-point 124/151 (index 21)
+2026-12-22 14:58:18,428 - kaldo - INFO - Completed IBZ k-point 125/151 (index 28)
+2026-12-22 14:58:18,428 - kaldo - INFO - Completed IBZ k-point 126/151 (index 65)
+2026-12-22 14:58:18,428 - kaldo - INFO - Completed IBZ k-point 127/151 (index 10)
+2026-12-22 14:58:18,428 - kaldo - INFO - Completed IBZ k-point 128/151 (index 132)
+2026-12-22 14:58:18,429 - kaldo - INFO - Completed IBZ k-point 129/151 (index 131)
+2026-12-22 14:58:18,429 - kaldo - INFO - Completed IBZ k-point 130/151 (index 6)
+2026-12-22 14:58:18,429 - kaldo - INFO - Completed IBZ k-point 131/151 (index 136)
+2026-12-22 14:58:18,429 - kaldo - INFO - Completed IBZ k-point 132/151 (index 16)
+2026-12-22 14:58:18,429 - kaldo - INFO - Completed IBZ k-point 133/151 (index 1)
+2026-12-22 14:58:18,429 - kaldo - INFO - Completed IBZ k-point 134/151 (index 141)
+2026-12-22 14:58:18,430 - kaldo - INFO - Completed IBZ k-point 135/151 (index 45)
+2026-12-22 14:58:18,430 - kaldo - INFO - Completed IBZ k-point 136/151 (index 148)
+2026-12-22 14:58:18,430 - kaldo - INFO - Completed IBZ k-point 137/151 (index 150)
+2026-12-22 14:58:18,430 - kaldo - INFO - Completed IBZ k-point 138/151 (index 140)
+2026-12-22 14:58:18,430 - kaldo - INFO - Completed IBZ k-point 139/151 (index 139)
+2026-12-22 14:58:18,431 - kaldo - INFO - Completed IBZ k-point 140/151 (index 52)
+2026-12-22 14:58:18,431 - kaldo - INFO - Completed IBZ k-point 141/151 (index 114)
+2026-12-22 14:58:18,431 - kaldo - INFO - Completed IBZ k-point 142/151 (index 66)
+2026-12-22 14:58:18,431 - kaldo - INFO - Completed IBZ k-point 143/151 (index 15)
+2026-12-22 14:58:18,431 - kaldo - INFO - Completed IBZ k-point 144/151 (index 4)
+2026-12-22 14:58:18,431 - kaldo - INFO - Completed IBZ k-point 145/151 (index 80)
+2026-12-22 14:58:18,432 - kaldo - INFO - Completed IBZ k-point 146/151 (index 36)
+2026-12-22 14:58:18,432 - kaldo - INFO - Completed IBZ k-point 147/151 (index 74)
+2026-12-22 14:58:18,432 - kaldo - INFO - Completed IBZ k-point 148/151 (index 42)
+2026-12-22 14:58:18,432 - kaldo - INFO - Completed IBZ k-point 149/151 (index 43)
+2026-12-22 14:58:18,432 - kaldo - INFO - Completed IBZ k-point 150/151 (index 22)
+2026-12-22 14:58:18,432 - kaldo - INFO - Completed IBZ k-point 151/151 (index 57)
+2026-12-22 14:58:47,775 - kaldo - INFO - '_project_crystal'  514.94 s
+2026-12-22 15:02:03,198 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/_sparse_phase_and_potential stored as 18116 per-mu arrays
+2026-12-22 15:05:18,360 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/_sparse_phase_and_potential
+2026-12-22 15:05:19,875 - kaldo - INFO - scattering_tensor: [18120 18122] * <class 'float'>
+2026-12-22 15:05:19,875 - kaldo - INFO - Memory needed: 2626 MB, available: 498988 / 540314 MB
+2026-12-22 15:13:04,349 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/_ps_gamma_and_gamma_tensor stored
+2026-12-22 15:13:05,854 - kaldo - INFO - _scattering_matrix: [18116 18116] * <class 'float'>
+2026-12-22 15:13:05,858 - kaldo - INFO - Memory needed: 2625 MB, available: 496647 / 540314 MB
+2026-12-22 15:13:06,163 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/bandwidth not found in numpy format, calculating bandwidth
+2026-12-22 15:13:06,167 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/anharmonic_bandwidth not found in numpy format, calculating anharmonic_bandwidth
+2026-12-22 15:13:06,169 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/_ps_and_gamma not found in numpy format, calculating _ps_and_gamma
+2026-12-22 15:13:12,142 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/_ps_gamma_and_gamma_tensor
+2026-12-22 15:13:12,202 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/_ps_and_gamma stored
+2026-12-22 15:13:12,292 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/anharmonic_bandwidth stored
+2026-12-22 15:13:12,460 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/bandwidth stored
+2026-12-22 15:13:41,505 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 15:13:41,606 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/frequency
+2026-12-22 15:13:45,766 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/_ps_gamma_and_gamma_tensor
+2026-12-22 15:13:47,107 - kaldo - INFO - _scattering_matrix: [18116 18116] * <class 'float'>
+2026-12-22 15:13:47,111 - kaldo - INFO - Memory needed: 2625 MB, available: 493794 / 540314 MB
+2026-12-22 15:13:47,452 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/bandwidth
+2026-12-22 15:14:15,836 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 15:14:15,896 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/frequency
+2026-12-22 15:14:18,786 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/_ps_gamma_and_gamma_tensor
+2026-12-22 15:14:20,141 - kaldo - INFO - _scattering_matrix: [18116 18116] * <class 'float'>
+2026-12-22 15:14:20,141 - kaldo - INFO - Memory needed: 2625 MB, available: 493852 / 540314 MB
+2026-12-22 15:14:20,429 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/bandwidth
+2026-12-22 15:14:49,381 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/heat_capacity not found in numpy format, calculating heat_capacity
+2026-12-22 15:14:49,853 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/heat_capacity stored
+2026-12-22 15:14:49,874 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/velocity
+2026-12-22 15:14:49,881 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 15:14:49,892 - kaldo - INFO - Conductivity calculated
+Infinite size conductivity from inversion (W/m-K): 8929.347
+2026-12-22 15:14:50,682 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/inverse/l_0_0_1000000000/fsms/300/quantum/conductivity not found in numpy format, calculating conductivity
+2026-12-22 15:14:50,690 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/inverse/l_0_0_1000000000/fsms/300/quantum/mean_free_path not found in numpy format, calculating mean_free_path
+2026-12-22 15:14:50,697 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 15:14:50,702 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/velocity
+2026-12-22 15:14:50,706 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 15:14:50,753 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/frequency
+2026-12-22 15:14:54,159 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/_ps_gamma_and_gamma_tensor
+2026-12-22 15:14:55,491 - kaldo - INFO - _scattering_matrix: [18116 18116] * <class 'float'>
+2026-12-22 15:14:55,492 - kaldo - INFO - Memory needed: 2625 MB, available: 493843 / 540314 MB
+2026-12-22 15:14:55,844 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/bandwidth
+2026-12-22 15:15:24,025 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 15:15:24,065 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/frequency
+2026-12-22 15:15:26,944 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/_ps_gamma_and_gamma_tensor
+2026-12-22 15:15:28,289 - kaldo - INFO - _scattering_matrix: [18116 18116] * <class 'float'>
+2026-12-22 15:15:28,289 - kaldo - INFO - Memory needed: 2625 MB, available: 493845 / 540314 MB
+2026-12-22 15:15:28,604 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/bandwidth
+2026-12-22 15:15:56,425 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 15:15:56,464 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/frequency
+2026-12-22 15:15:59,999 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/_ps_gamma_and_gamma_tensor
+2026-12-22 15:16:01,341 - kaldo - INFO - _scattering_matrix: [18116 18116] * <class 'float'>
+2026-12-22 15:16:01,345 - kaldo - INFO - Memory needed: 2625 MB, available: 493842 / 540314 MB
+2026-12-22 15:16:01,758 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/bandwidth
+2026-12-22 15:16:29,349 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/inverse/l_0_0_1000000000/fsms/300/quantum/mean_free_path stored
+2026-12-22 15:16:29,372 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/300/quantum/heat_capacity
+2026-12-22 15:16:29,379 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/velocity
+2026-12-22 15:16:29,421 - kaldo - INFO - Loading ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/physical_mode
+2026-12-22 15:16:29,427 - kaldo - INFO - Conductivity calculated
+2026-12-22 15:16:29,498 - kaldo - INFO - ALD_CNT/1_1_151/ifc_v4_req-auto_harm-wigner-seitz_third-source_9f9650cbd68bdcb2_2833815e64bba76d_9f9650cbd68bdcb2/inverse/l_0_0_1000000000/fsms/300/quantum/conductivity stored
+Finite size conductivity from inversion (W/m-K): 8926.218
