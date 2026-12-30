@@ -23,8 +23,8 @@ dyn.run(fmax=0.0001)
 atoms = read('Si.traj')
 
 # Config super cell and calculator input
-second_supercell = np.array([10, 10, 10])
-third_supercell = np.array([5, 5, 5])
+second_supercell = np.array([4, 4, 4])
+third_supercell = np.array([4, 4, 4])
 
 # Create a finite difference object
 forceconstants_config  = {'atoms':atoms,'supercell': second_supercell, 
@@ -46,7 +46,7 @@ np.save("Cij.npy", Cij)
 # Define k-point grids, temperature
 # and the assumption for the
 # phonon poluation (i.e classical vs. quantum)
-k = 15
+k = 12
 kpts = [k, k, k]
 temperature = 300
 is_classic = False
