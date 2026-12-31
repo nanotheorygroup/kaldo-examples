@@ -38,12 +38,14 @@ k_points = 151
 # along the direction of transport (z-axis)
 kpts = [1, 1, k_points]
 temperature = 300
+
 # Create a phonon object
 phonons = Phonons(forceconstants=forceconstants,
                   kpts=kpts,
                   is_classic=False,
                   temperature=temperature,
                   is_nw=True,
+                  broadening_kernel='tdep',
                   folder='ALD_CNT',
                   storage='numpy')
 

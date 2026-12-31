@@ -1,3 +1,4 @@
+from mattersim.forcefield import MatterSimCalculator
 from ase.build import bulk
 from ase.filters import StrainFilter
 from ase.io import read
@@ -7,7 +8,6 @@ from kaldo.forceconstants import ForceConstants
 from kaldo.phonons import Phonons
 import kaldo.controllers.plotter as plotter
 import matplotlib.pyplot as plt
-from mattersim.forcefield import MatterSimCalculator
 import numpy as np
 import torch
 

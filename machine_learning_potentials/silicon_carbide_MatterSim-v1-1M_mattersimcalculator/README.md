@@ -14,9 +14,9 @@
   
   - The thermal conductivity is then calculated using both direct inversion and with isotopic scattering included.
  
-- Navigate to `ALD_SiC_MatterSim/15_15_15/` to view calculated properties during simulations.
-- Navigate to `plots/15_15_15/` to view figures generated during simulations.
+- Navigate to `ALD_SiC_MatterSim/12_12_12/` to view calculated properties during simulations.
+- Navigate to `plots/12_12_12/` to view figures generated during simulations.
   - Alternatively, use the jupyter notebook `kALDo_with_MatterSim_gallery.ipynb` to visualize all properties calculated during simulations.
  
- Reference Thermal Conductivity (10x10x10 2nd order supercell, 5x5x5 3rd order supercell, 15x15x15 k-point mesh):
-  - ***434.8 W/m-K (Inversion), 373.7 W/m-K (Isotopic)***
+ Reference Thermal Conductivity (4x4x4 2nd order supercell, 4x4x4 3rd order supercell, 12x12x12 k-point mesh):
+  - ***427.3 W/m-K (Inversion), 369.4 W/m-K (Isotopic)***

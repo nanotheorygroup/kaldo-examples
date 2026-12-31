@@ -24,7 +24,11 @@ force_constants = ForceConstants.from_folder(
     folder="fc_DFT",
     format="qe-sheng",
 )
-
+Cij = force_constants.elastic_prop()
+print("C11: %.1f GPa" %Cij[0, 0, 0, 0])
+print("C12: %.1f GPa" %Cij[0, 0, 1, 1])
+print("C44: %.1f GPa" %Cij[1, 2, 1, 2])
+print("Bulk Modulus:  %.1f GPa" %((Cij[0, 0, 0, 0] + 2 * Cij[0, 0, 1, 1])/3))
 
 # -- Set up the phonon object and the harmonic property calculations -- #
 
