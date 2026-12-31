@@ -44,6 +44,7 @@ phonons_config = {
     "is_classic": False,
     "temperature": 300,  # 'temperature'=300K
     "folder": "ALD_si_bulk",
+    "broadening_kernel":'tdep',
     "storage": "numpy",
 }
 

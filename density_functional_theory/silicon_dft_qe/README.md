@@ -29,4 +29,4 @@ uv run python thermal_conductivity.py
 After finishing this step, you can run the Jupyter notebook `kALDo_with_QE_gallery.ipynb` for various properties. 
 
  Reference thermal conductivity for example (8x8x8 2nd order supercell, 3x3x3 3rd order supercell, 14x14x14 k-point mesh):
- - **146.0 W/m-K (Inversion), 133.1 W/m-K (Isotopic)**
+ - **141.9 W/m-K (Inversion), 128.6 W/m-K (Isotopic)**
