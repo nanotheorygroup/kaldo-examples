@@ -57,6 +57,7 @@ phonons = Phonons(forceconstants=forceconstants,
                 kpts=kpts,
                 is_classic=is_classic,
                 temperature=temperature,
+                broadening_kernel='tdep',
                 folder='ALD_Si_NEP',
                 storage='numpy')
 

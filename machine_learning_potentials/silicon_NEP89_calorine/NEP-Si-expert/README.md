@@ -19,4 +19,4 @@
   - Alternatively, use the jupyter notebook `kALDo_with_NEP_gallery.ipynb` to visualize all properties calculated during simulations.
  
 Reference Thermal Conductivity (4x4x4 2nd order supercell, 4x4x4 3rd order supercell, 12x12x12 k-point mesh):
-  - ***131.9 W/m-K (Inversion), 118.8 W/m-K (Isotopic)***
+  - ***123.2 W/m-K (Inversion), 111.8 W/m-K (Isotopic)***
