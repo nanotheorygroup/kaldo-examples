@@ -28,4 +28,4 @@ uv pip install kaldo upet
   - Alternatively, use the jupyter notebook `kALDo_with_upet_gallery.ipynb` to visualize all properties calculated during simulations.
  
  Reference Thermal Conductivity (12x12x12 2nd order supercell, 4x4x4 3rd order supercell, 12x12x12 k-point mesh):
-  - ***8.0 W/m-K (Inversion), 7.5 W/m-K (Isotopic) (experimental reference: 7 W/m-K)***
+  - ***7.9 W/m-K (Inversion), 7.5 W/m-K (Isotopic) (experimental reference: 7 W/m-K)***

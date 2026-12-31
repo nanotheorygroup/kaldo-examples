@@ -1,5 +1,5 @@
 from ase.build import bulk
-from ase.constraints import StrainFilter
+from ase.filters import StrainFilter
 from ase.constraints import FixSymmetry
 from ase.io import read
 from ase.optimize import BFGS
@@ -10,10 +10,10 @@ from kaldo.conductivity import Conductivity
 import matplotlib.pyplot as plt
 import numpy as np
 import os
-from upet.calculator import UPETCalculator
+from upet.ase import UPETCalculator
 
 # Set up calculator
-calc = UPETCalculator(model="pet-mad-s", device="cuda")
+calc = UPETCalculator(model="pet-omat-s", device="cuda")
 
 # Create NaCl cubic structure
 raw_atoms = bulk("NaCl", "rocksalt", a=5.59)
@@ -33,7 +33,7 @@ print('Optimized Lattices: %.2f Å' % (
     atoms.cell.cellpar()[0] * np.sqrt(2)))
 
 # Config super cell and calculator input
-second_supercell = np.array([12, 12, 12])
+second_supercell = np.array([4, 4, 4])
 third_supercell = np.array([4, 4, 4])
 
 # Create a finite difference object
@@ -68,6 +68,7 @@ phonons = Phonons(forceconstants=forceconstants,
                 kpts=kpts,
                 is_classic=is_classic,
                 temperature=temperature,
+                broadening_kernel='tdep',
                 folder='ALD_NaCl_upet/',
                 storage='numpy')
 
