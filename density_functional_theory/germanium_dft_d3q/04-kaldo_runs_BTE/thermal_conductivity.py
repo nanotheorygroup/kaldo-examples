@@ -18,11 +18,11 @@ forceconstants = ForceConstants.from_folder(
     root, supercell=ini_sc, third_supercell=np.array([3, 3, 3]), format="qe-d3q"
 )
 
-# Cij = forceconstants.elastic_prop()
-# print("C11: %.1f GPa" %Cij[0, 0, 0, 0])
-# print("C12: %.1f GPa" %Cij[0, 0, 1, 1])
-# print("C44: %.1f GPa" %Cij[1, 2, 1, 2])
-# print("Bulk Modulus:  %.1f GPa" %((Cij[0, 0, 0, 0] + 2 * Cij[0, 0, 1, 1])/3))
+Cij = forceconstants.elastic_prop()
+print("C11: %.1f GPa" %Cij[0, 0, 0, 0])
+print("C12: %.1f GPa" %Cij[0, 0, 1, 1])
+print("C44: %.1f GPa" %Cij[1, 2, 1, 2])
+print("Bulk Modulus:  %.1f GPa" %((Cij[0, 0, 0, 0] + 2 * Cij[0, 0, 1, 1])/3))
 # np.save("Cij.npy", Cij)
 
 ### Set up the phonon object and the anharmonic properties calculations ####
@@ -44,6 +44,7 @@ phonons_config = {
     "is_classic": False,
     "temperature": temperature,  #'temperature'=300K
     "folder": "ald",
+    "broadening_kernel":'tdep',
     "storage": "numpy",
 }
 
