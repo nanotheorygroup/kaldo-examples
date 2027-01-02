@@ -19,13 +19,46 @@ from ase.constraints import FixSymmetry
 from ase.filters import StrainFilter
 from ase.optimize import BFGS
 
-from upet.calculator import UPETCalculator
+from upet.ase import UPETCalculator
 from kaldo.ensemble import PhononsEnsemble
 import kaldo.controllers.plotter as plotter
 
+
+def save_ensemble(path, ensemble, atoms, supercell, observables=("frequency",), **meta):
+    """Write one .npz holding everything needed to rebuild or re-analyse the ensemble.
+
+    second            (n_members, ...) symmetrized 2nd-order force constants, eV/A^2
+    <obs>_members     (n_members, n_k, n_modes) per-member values
+    <obs>_mean/_std   aggregated values, as returned by ensemble.mean_std
+    numbers/positions/cell/pbc/supercell   the relaxed unit cell the IFCs belong to
+    meta              any extra scalars / small arrays (kpts, delta_shift, labels ...)
+    """
+    data = {
+        "second": np.stack([np.asarray(m.forceconstants.second.value)
+                            for m in ensemble.members]),
+        "numbers": atoms.get_atomic_numbers(),
+        "positions": atoms.get_positions(),
+        "cell": np.asarray(atoms.cell),
+        "pbc": atoms.pbc,
+        "supercell": np.asarray(supercell),
+    }
+    for obs in observables:
+        stacked = np.stack([np.asarray(getattr(m, obs)) for m in ensemble.members])
+        data[f"{obs}_members"] = stacked
+        data[f"{obs}_mean"] = stacked.mean(axis=0)
+        data[f"{obs}_std"] = stacked.std(axis=0)
+    for key, val in meta.items():
+        data[f"meta_{key}"] = np.asarray(val)
+    np.savez_compressed(path, **data)
+
+
 DEVICE = "cpu"
-SUPERCELL = (3, 3, 3)
-KPTS = (5, 5, 5)
+SUPERCELL = [3, 3, 3]
+KPTS = [15, 15, 15]
+DELTA_SHIFT = 3e-2
+TEMPERATURE = 300
+MODELS = ["pet-mad-xs", "pet-mad-s"]
+OUTPUT = "si_ensemble.npz"
 
 # Independent committee members: the XS and S PET-MAD variants.
 members = [
@@ -49,11 +82,12 @@ ensemble = PhononsEnsemble.from_calculators(
 )
 
 mean, std = ensemble.mean_std("frequency")
+
+# Save force constants, relaxed cell, per-member frequencies and settings.
+# This replaces np.save('ensemble.npy', ensemble).
+save_ensemble(
+    OUTPUT, ensemble, atoms, SUPERCELL,
+    kpts=KPTS, delta_shift=DELTA_SHIFT, temperature=TEMPERATURE, labels=MODELS,
+)
 print("mean frequency shape:", mean.shape)
 print("max frequency std over the k-point mesh (THz):", float(std.max()))
-
-# Each ensemble member is an ordinary Phonons object, usable with any kaldo
-# plotting or analysis. Here we save the dispersion of the first member.
-plotter.plot_dispersion(ensemble.members[0], is_showing=False)
-plt.savefig("dispersion_member0.png", dpi=150)
-print("Saved dispersion_member0.png")

@@ -24,6 +24,7 @@ phonons = Phonons(forceconstants=tdep_fcs,
                 kpts=kpts,
                 is_classic=is_classic,
                 temperature=temperature,
+                broadening_kernel='tdep',
                 folder='ALD_CsPbBr3_NEP',
                 storage='numpy')
 
